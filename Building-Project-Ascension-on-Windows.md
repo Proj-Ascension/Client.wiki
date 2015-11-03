@@ -16,7 +16,7 @@
 
 - MSVC (if applicable)
 
-    Sadly, Microsoft doesn't distribute the tools necessary to build applications in the SDK, so you need full Visual Studio in order to compile. Thankfully, the [community](http://go.microsoft.com/fwlink/?LinkId=517284) edition compiles just fine, free of charge. You don't need any of the extra features, so feel free to untick everything.
+    Microsoft has now made C++ build tools separate from Visual Studio, which can be acquired [here](https://www.microsoft.com/en-us/download/details.aspx?id=49512) if you don't wish to install Visual Studio to build. However, if you were so inclined, the [community](http://go.microsoft.com/fwlink/?LinkId=517284) edition compiles just fine, free of charge. You don't need any of the extra features, so feel free to untick everything.
 
 - Project Ascension (duh)
     
